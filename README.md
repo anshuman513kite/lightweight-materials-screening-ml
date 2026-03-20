@@ -1,9 +1,11 @@
 # lightweight-materials-screening-ml
 
-ML-based exploration of lightweight materials and property trade-offs using structural features and machine learning.
+ML-based exploration of lightweight materials and property trade-offs 
+using structural features and machine learning.
 
 ## Objective
-Build a regression model to predict bulk modulus (log10(K_VRH)) from material structure, with a focus on identifying lightweight yet mechanically strong materials.
+Build a regression model to predict bulk modulus (log10(K_VRH)) from material 
+structure, with a focus on identifying lightweight yet mechanically strong materials.
 
 ## Dataset
 - Source: Matminer (matbench_log_kvrh)
@@ -19,4 +21,6 @@ Build a regression model to predict bulk modulus (log10(K_VRH)) from material st
 Model predicts bulk modulus using structural features with good agreement (MAE ~0.12).
 
 ## Status
-Work in progress
+## Summary
+This project demonstrates a simple ML pipeline for screening materials based on 
+structural features.
